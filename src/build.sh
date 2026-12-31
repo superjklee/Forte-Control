@@ -18,6 +18,6 @@ cat > "$app/Info.plist" <<'PLIST'
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 </dict></plist>
 PLIST
-cp AppIcon.icns Wordmark.png Inter.ttf Inter-OFL.txt "$app/Resources/"
-clang -O2 -Wall -fobjc-arc -mmacosx-version-min=14.0 Control.m -framework Cocoa -framework CoreText -framework IOKit -framework CoreAudio -framework AudioToolbox -framework AVFoundation -framework Accelerate -o "$app/MacOS/ForteControl"
+cp ../LICENSE AppIcon.icns Wordmark.png Inter.ttf Inter-OFL.txt "$app/Resources/"
+clang -arch x86_64 -arch arm64 -O2 -Wall -fobjc-arc -mmacosx-version-min=14.0 Control.m -framework Cocoa -framework CoreText -framework IOKit -framework CoreAudio -framework AudioToolbox -framework AVFoundation -framework Accelerate -o "$app/MacOS/ForteControl"
 codesign --force --sign - "$app/.."

@@ -16,3 +16,8 @@
 
 !/README.md
 !/LICENSE
+
+!/screenshots/
+/screenshots/*
+!/screenshots/mixer.png
+!/screenshots/spectrum.png
