@@ -1,0 +1,18 @@
+# Only reviewed source and test files belong in the initial snapshot.
+/*
+!/.gitignore
+!/src/
+!/tests/
+/src/*
+!/src/*.h
+!/src/Control.m
+!/src/build.sh
+!/src/AppIcon.icns
+!/src/Wordmark.png
+!/src/Inter.ttf
+!/src/Inter-OFL.txt
+/tests/*
+!/tests/*.c
+
+!/README.md
+!/LICENSE
